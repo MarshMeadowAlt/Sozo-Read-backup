@@ -1,3 +1,7 @@
+> **Backup/clone of [MarshMeadow/Sozo-Read](https://github.com/MarshMeadow/Sozo-Read)** — mirrored copy for archival; development happens on the original repo.
+
+---
+
 # Sozo Read
 
 <p align="center">
